@@ -15,10 +15,14 @@
 |column name|data type|details|
 |-|-|-|
 |`id`|integer|not null, primary key|
+|`title`|string|not null|
+|`category`|string|not null|
 |`body`|text|not null|
 |`author_id`|integer|not null, indexed, foreign key|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
+
+Projects will also contain a cover image and images within the body. Not sure if this goes in this table or if it's just referenced from the body...
 
 * `author_id` references `users`
 * index on `author_id`
