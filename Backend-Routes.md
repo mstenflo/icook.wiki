@@ -10,7 +10,11 @@
 
 ## projects
 `GET /api/projects` - gets relevant recipe
+
 `GET /api/projects/:id` - gets a specific recipe
+
 `POST /api/projects/` - creates a new recipe
+
 `PATCH /api/projects/:id` - edits an existing recipe
+
 `DELETE /api/projects/:id` - removes an existing recipe
