@@ -1,7 +1,7 @@
 ```
 {
   entities: {
-
+      recipes: {
       1: {
         id: 1,
         title: "Chocolate Chip Cookies"
