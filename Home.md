@@ -1,7 +1,8 @@
-Welcome to the Instructables Wiki!
+Welcome to the iCook Wiki!
+iCook is an Instructables clone for recipes
 
-# Instructables Design Documents
-[Instructables Live](https://github.com/mstenflo/Full-stack/wiki)
+# iCook Design Documents
+[iCook Live](https://github.com/mstenflo/Full-stack/wiki)
 
 * [MVP List](https://github.com/mstenflo/Full-stack/wiki/MVP-List)
 * [Schema](https://github.com/mstenflo/Full-stack/wiki/Schema)
