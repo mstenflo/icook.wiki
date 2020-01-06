@@ -1,1 +1,1 @@
-Welcome to the Full-stack wiki!
+Wiki page for Fullstack project
