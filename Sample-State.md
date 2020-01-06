@@ -1,25 +1,26 @@
-``{
+```
+{
   entities: {
 
       1: {
         id: 1,
-        title: "Build a boat"
-        category: "Construction"
-        body: "Here are the instructions on how to build a boat",
+        title: "Chocolate Chip Cookies"
+        category: "Desserts"
+        body: "Here are the instructions on how to bake some delicious cookies",
         authorId: 3,
       },
      2: {
         id: 2,
-        title: "Make a paper airplane"
-        category: "Crafts"
+        title: "Lasagna"
+        category: "Main dish"
         body: "Directions...",
         authorId: 14,
       },
       3: {
         id: 3,
-        title: "Learn to Dance"
-        category: "Fitness"
-        body: "Here are the instructions on how to build a boat",
+        title: "Saffron Risotto"
+        category: "Main dish"
+        body: "Here are the instructions on how to cook risotto",
         authorId: 3,
       }
     },
@@ -38,12 +39,12 @@
       6: {
         userId: 3,
         projectId: 1,
-        body: "Works perfectly"
+        body: "Delicious"
       },
       11: {
         userId: 14,
         projectId: 1,
-        body: "Mine sank"
+        body: "too sweet"
       },
       12: {
         userId: 14,
