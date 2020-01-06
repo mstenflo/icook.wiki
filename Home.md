@@ -6,4 +6,4 @@ Welcome to the Instructables Wiki!
 * [Schema](https://github.com/mstenflo/Full-stack/wiki/Schema)
 * [Sample State](https://github.com/mstenflo/Full-stack/wiki/Sample-State)
 * [Frontend Routes and Components](https://github.com/mstenflo/Full-stack/wiki/Frontend-Routes)
-* [Backend Routes](https://github.com/mstenflo/Full-stack/wiki/Backend Routes)
+* [Backend Routes](https://github.com/mstenflo/Full-stack/wiki/Backend-Routes)
