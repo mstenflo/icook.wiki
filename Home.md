@@ -1,7 +1,7 @@
 Welcome to the Instructables Wiki!
 
 # Instructables Design Documents
-[Instructable Live](https://github.com/mstenflo/Full-stack/wiki)
+[Instructables Live](https://github.com/mstenflo/Full-stack/wiki)
 
 * [MVP List](https://github.com/mstenflo/Full-stack/wiki/MVP-List)
 * [Schema](https://github.com/mstenflo/Full-stack/wiki/Schema)
