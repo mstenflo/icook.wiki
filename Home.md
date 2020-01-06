@@ -1,4 +1,5 @@
 Welcome to the iCook Wiki!
+
 iCook is an Instructables clone for recipes
 
 # iCook Design Documents
