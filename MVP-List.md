@@ -1,4 +1,4 @@
-# Instructables
+# iCook
 
 * Projects
 * Commenting on projects
