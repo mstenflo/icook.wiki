@@ -16,17 +16,17 @@ iCook is an instructables clone holding a database of recipes that allows users 
 ### 4. Steps (January 14 2020, 1 day)
 * logged in users can add steps to their recipes
 
-### 4. Commenting on recipes (January 15, 2020, 1 day)
+### 5. Commenting on recipes (January 15, 2020, 1 day)
 * users can comment on recipes
 
-### 5. Adding photos and videos to recipes (January 15, 2020, 1 day)
+### 6. Adding photos and videos to recipes (January 15, 2020, 1 day)
 * users can add photos or videos to their recipes
 
-### 6. Searching recipes (January 16, 2020, 1 day)
+### 7. Searching recipes (January 16, 2020, 1 day)
 * Users can search recipes by keyword
 
-### 7. Production README (January 17, 2020, 1 day)
+### 8. Production README (January 17, 2020, 1 day)
 
-### 8. Bonus
+### 9. Bonus
 * Bonus: Featured project channels
 * Bonus: Categories
