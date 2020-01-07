@@ -3,7 +3,7 @@ iCook is an instructables clone holding a database of recipes that allows users 
 
 ### 1. Hosting on Heroku (January 6, 2020)
 
-### 2. New accout creation, login, and guest demo login (January 8, 2020, 2 days)
+### 2. New account creation, login, and guest demo login (January 8, 2020, 2 days)
 * users can sign up, sign in, log out
 * users can use a demo login to access the site
 * users cannot create new recipes without logging in
@@ -13,7 +13,10 @@ iCook is an instructables clone holding a database of recipes that allows users 
 * users can view a list of recipes
 * logged in users can edit their recipes
 
-### 4. Commenting on recipes (January 14, 2020, 2 days)
+### 4. Steps (January 14 2020, 1 day)
+* logged in users can add steps to their recipes
+
+### 4. Commenting on recipes (January 15, 2020, 1 day)
 * users can comment on recipes
 
 ### 5. Adding photos and videos to recipes (January 15, 2020, 1 day)
